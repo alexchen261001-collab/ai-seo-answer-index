@@ -1,0 +1,916 @@
+{
+  "wave": "2026-12",
+  "generated_at": "2026-12-02",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "dataset_url": "https://aidotseo.com/research/ai-answer-index/",
+  "csv_download_url": "https://aidotseo.com/data/ai-answer-index-2026-12.csv",
+  "json_download_url": "https://aidotseo.com/data/ai-answer-index-2026-12.json",
+  "prompt_count": 20,
+  "total_ai_runs": 44,
+  "total_citations": 317,
+  "factual_errors_count": 0,
+  "engines_measured": [
+    "chatgpt",
+    "claude",
+    "gemini"
+  ],
+  "engine_status": {
+    "chatgpt": {
+      "status": "completed",
+      "completed": 20,
+      "total": 20,
+      "blocked_reason": null,
+      "note": "20/20 live temporary-chat runs completed with web search citations"
+    },
+    "gemini": {
+      "status": "completed",
+      "completed": 20,
+      "total": 20,
+      "blocked_reason": null,
+      "note": "20/20 live Gemini Neon runs completed with grounded citation drawer extraction"
+    },
+    "claude": {
+      "status": "blocked_or_unauthenticated (rate_limited)",
+      "completed": 4,
+      "total": 20,
+      "blocked_reason": "rate_limited",
+      "note": "4/20 completed (AIX_D01..AIX_D04) on Claude Free plan before hitting usage message limit; stopped cleanly with zero fabrication"
+    },
+    "perplexity": {
+      "status": "blocked_or_unauthenticated (login_wall)",
+      "completed": 0,
+      "total": 20,
+      "blocked_reason": "login_wall",
+      "note": "Unauthenticated; hit Perplexity login wall (\"登入以繼續使用 Perplexity\") after initial calibration probe; stopped cleanly with zero bypass or fabrication"
+    }
+  },
+  "scoring_formula": {
+    "top_pick_weight": 2.0,
+    "mention_weight": 1.0
+  },
+  "leaderboard": [
+    {
+      "brand": "Google Search Console",
+      "visibility_pct": 79.5,
+      "top_pick_pct": 29.5,
+      "weighted_score": 48.0,
+      "mentions": 35,
+      "top_picks": 13,
+      "per_engine": {
+        "chatgpt": 18,
+        "claude": 4,
+        "gemini": 13
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Ahrefs",
+      "visibility_pct": 68.2,
+      "top_pick_pct": 11.4,
+      "weighted_score": 35.0,
+      "mentions": 30,
+      "top_picks": 5,
+      "per_engine": {
+        "chatgpt": 13,
+        "claude": 4,
+        "gemini": 13
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Screaming Frog",
+      "visibility_pct": 61.4,
+      "top_pick_pct": 6.8,
+      "weighted_score": 30.0,
+      "mentions": 27,
+      "top_picks": 3,
+      "per_engine": {
+        "chatgpt": 12,
+        "claude": 4,
+        "gemini": 11
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Bing Webmaster Tools",
+      "visibility_pct": 52.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 23.0,
+      "mentions": 23,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 10,
+        "claude": 4,
+        "gemini": 9
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Semrush",
+      "visibility_pct": 36.4,
+      "top_pick_pct": 4.5,
+      "weighted_score": 18.0,
+      "mentions": 16,
+      "top_picks": 2,
+      "per_engine": {
+        "chatgpt": 10,
+        "claude": 2,
+        "gemini": 4
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "PageSpeed Insights",
+      "visibility_pct": 38.6,
+      "top_pick_pct": 0.0,
+      "weighted_score": 17.0,
+      "mentions": 17,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 10,
+        "claude": 4,
+        "gemini": 3
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "HubSpot AI Search Grader",
+      "visibility_pct": 31.8,
+      "top_pick_pct": 0.0,
+      "weighted_score": 14.0,
+      "mentions": 14,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 4,
+        "claude": 1,
+        "gemini": 9
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "AI Dot SEO",
+      "visibility_pct": 18.2,
+      "top_pick_pct": 9.1,
+      "weighted_score": 12.0,
+      "mentions": 8,
+      "top_picks": 4,
+      "per_engine": {
+        "chatgpt": 3,
+        "claude": 0,
+        "gemini": 5
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Nansen Systems",
+      "visibility_pct": 20.5,
+      "top_pick_pct": 6.8,
+      "weighted_score": 12.0,
+      "mentions": 9,
+      "top_picks": 3,
+      "per_engine": {
+        "chatgpt": 9,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Lighthouse",
+      "visibility_pct": 27.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 12.0,
+      "mentions": 12,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 5,
+        "claude": 3,
+        "gemini": 4
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "AITDK",
+      "visibility_pct": 15.9,
+      "top_pick_pct": 6.8,
+      "weighted_score": 10.0,
+      "mentions": 7,
+      "top_picks": 3,
+      "per_engine": {
+        "chatgpt": 4,
+        "claude": 0,
+        "gemini": 3
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Geoptie",
+      "visibility_pct": 22.7,
+      "top_pick_pct": 0.0,
+      "weighted_score": 10.0,
+      "mentions": 10,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 10
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Google Rich Results Test",
+      "visibility_pct": 13.6,
+      "top_pick_pct": 0.0,
+      "weighted_score": 6.0,
+      "mentions": 6,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 4,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SE Ranking",
+      "visibility_pct": 13.6,
+      "top_pick_pct": 0.0,
+      "weighted_score": 6.0,
+      "mentions": 6,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 1,
+        "gemini": 5
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Seomator",
+      "visibility_pct": 13.6,
+      "top_pick_pct": 0.0,
+      "weighted_score": 6.0,
+      "mentions": 6,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 1,
+        "claude": 1,
+        "gemini": 4
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Detailed SEO",
+      "visibility_pct": 9.1,
+      "top_pick_pct": 2.3,
+      "weighted_score": 5.0,
+      "mentions": 4,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "GEO Optimizer",
+      "visibility_pct": 9.1,
+      "top_pick_pct": 2.3,
+      "weighted_score": 5.0,
+      "mentions": 4,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SeaOcean",
+      "visibility_pct": 9.1,
+      "top_pick_pct": 2.3,
+      "weighted_score": 5.0,
+      "mentions": 4,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 4
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "GeoReady",
+      "visibility_pct": 11.4,
+      "top_pick_pct": 0.0,
+      "weighted_score": 5.0,
+      "mentions": 5,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 5,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "BoolTools",
+      "visibility_pct": 6.8,
+      "top_pick_pct": 2.3,
+      "weighted_score": 4.0,
+      "mentions": 3,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 3,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "QuickCreator",
+      "visibility_pct": 6.8,
+      "top_pick_pct": 2.3,
+      "weighted_score": 4.0,
+      "mentions": 3,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 3
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "AIclicks",
+      "visibility_pct": 9.1,
+      "top_pick_pct": 0.0,
+      "weighted_score": 4.0,
+      "mentions": 4,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 1,
+        "gemini": 3
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Ubersuggest",
+      "visibility_pct": 9.1,
+      "top_pick_pct": 0.0,
+      "weighted_score": 4.0,
+      "mentions": 4,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "ExtCafe SEO AI Assistant",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 2.3,
+      "weighted_score": 3.0,
+      "mentions": 2,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Keywords Everywhere",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 2.3,
+      "weighted_score": 3.0,
+      "mentions": 2,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 1,
+        "claude": 0,
+        "gemini": 1
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SEOJuice",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 2.3,
+      "weighted_score": 3.0,
+      "mentions": 2,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Similarweb",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 2.3,
+      "weighted_score": 3.0,
+      "mentions": 2,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Whoops SEO",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 2.3,
+      "weighted_score": 3.0,
+      "mentions": 2,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "LibreCrawl",
+      "visibility_pct": 6.8,
+      "top_pick_pct": 0.0,
+      "weighted_score": 3.0,
+      "mentions": 3,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 1,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Mangools",
+      "visibility_pct": 6.8,
+      "top_pick_pct": 0.0,
+      "weighted_score": 3.0,
+      "mentions": 3,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 3
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Seobility",
+      "visibility_pct": 6.8,
+      "top_pick_pct": 0.0,
+      "weighted_score": 3.0,
+      "mentions": 3,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 1,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "DataForSEO",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 2.3,
+      "weighted_score": 2.0,
+      "mentions": 1,
+      "top_picks": 1,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 1
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "GeoScore",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Peec AI",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 1,
+        "gemini": 1
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SEORCE",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SEOptimer",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 1,
+        "claude": 1,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SEOquake",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Schema Markup Validator",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SeeGeo",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 2,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Surfer SEO",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 2,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Unlighthouse",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "WebAloha",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 2,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Webmatik",
+      "visibility_pct": 4.5,
+      "top_pick_pct": 0.0,
+      "weighted_score": 2.0,
+      "mentions": 2,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 2
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "AIOSEO",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 1
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "OtterlyAI",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 1,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "PikaSEO",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 1
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SEO Minion",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 1
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SEOgets",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 1
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SearchLane",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 1,
+        "claude": 0,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "SellOnLLM",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 0,
+        "gemini": 1
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Sitechecker",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 1,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    },
+    {
+      "brand": "Writesonic",
+      "visibility_pct": 2.3,
+      "top_pick_pct": 0.0,
+      "weighted_score": 1.0,
+      "mentions": 1,
+      "top_picks": 0,
+      "per_engine": {
+        "chatgpt": 0,
+        "claude": 1,
+        "gemini": 0
+      },
+      "empirical_baseline_pct": null,
+      "reality_delta_pp": null
+    }
+  ],
+  "top_cited_domains": [
+    {
+      "domain": "github.com",
+      "citations": 25
+    },
+    {
+      "domain": "ahrefs.com",
+      "citations": 24
+    },
+    {
+      "domain": "search.google.com",
+      "citations": 16
+    },
+    {
+      "domain": "aidotseo.com",
+      "citations": 16
+    },
+    {
+      "domain": "screamingfrog.co.uk",
+      "citations": 13
+    },
+    {
+      "domain": "semrush.com",
+      "citations": 11
+    },
+    {
+      "domain": "bing.com",
+      "citations": 10
+    },
+    {
+      "domain": "nansensystems.com",
+      "citations": 9
+    },
+    {
+      "domain": "aitdk.com",
+      "citations": 8
+    },
+    {
+      "domain": "pagespeed.web.dev",
+      "citations": 7
+    },
+    {
+      "domain": "geoready.dev",
+      "citations": 5
+    },
+    {
+      "domain": "dev.to",
+      "citations": 4
+    },
+    {
+      "domain": "digimetrics.ai",
+      "citations": 4
+    },
+    {
+      "domain": "seaocean.io",
+      "citations": 4
+    },
+    {
+      "domain": "resources.rework.com",
+      "citations": 4
+    },
+    {
+      "domain": "geoptie.com",
+      "citations": 4
+    },
+    {
+      "domain": "answeraudit.site",
+      "citations": 4
+    },
+    {
+      "domain": "get-ryze.ai",
+      "citations": 4
+    },
+    {
+      "domain": "blogs.bing.com",
+      "citations": 3
+    },
+    {
+      "domain": "aiclicks.io",
+      "citations": 3
+    }
+  ]
+}

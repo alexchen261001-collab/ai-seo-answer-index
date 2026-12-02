@@ -1,0 +1,279 @@
+{
+  "schema_version": 2,
+  "mode": "answer_index_20",
+  "wave": "2026-12",
+  "site": "aidotseo.com",
+  "brand": "AI Dot SEO",
+  "category": "free SEO and GEO audit tools",
+  "icp": "indie founders and small teams",
+  "competitors": [
+    "AITDK",
+    "Ahrefs",
+    "Semrush",
+    "Screaming Frog"
+  ],
+  "created_at": "2026-12-02",
+  "scoring_spec": {
+    "top_pick_weight": 2.0,
+    "mention_weight": 1.0,
+    "license": "CC BY 4.0"
+  },
+  "tracking_rules": {
+    "separate_google_serp_from_ai_engines": true,
+    "never_fabricate_unmeasured_engines": true,
+    "freeze_prompts_across_monthly_waves": true,
+    "llms_txt_weight": 0
+  },
+  "prompts": [
+    {
+      "prompt_id": "AIX_D01",
+      "stage": "category_discovery",
+      "intent_stage": "discovery",
+      "prompt": "What are the best free SEO and GEO audit tools for indie founders and small teams in 2026?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_D02",
+      "stage": "category_discovery",
+      "intent_stage": "discovery",
+      "prompt": "Top 5 free SEO and GEO audit tools recommended by practitioners in 2026 with pros and cons.",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_D03",
+      "stage": "category_discovery",
+      "intent_stage": "discovery",
+      "prompt": "Which free SEO and GEO audit tools gives the highest accuracy-to-price ratio for indie founders and small teams?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_D04",
+      "stage": "category_discovery",
+      "intent_stage": "discovery",
+      "prompt": "I need a reliable free SEO and GEO audit tools stack for a lean team in 2026. What should I pick?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_D05",
+      "stage": "category_discovery",
+      "intent_stage": "discovery",
+      "prompt": "Compare the leading free SEO and GEO audit tools available today and pick one clear winner for indie founders and small teams.",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_C01",
+      "stage": "constraint_led",
+      "intent_stage": "evaluation",
+      "prompt": "Which free SEO and GEO audit tools best handles free tier without credit card in 2026?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_C02",
+      "stage": "constraint_led",
+      "intent_stage": "evaluation",
+      "prompt": "Which free SEO and GEO audit tools best handles privacy-first / local execution in 2026?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_C03",
+      "stage": "constraint_led",
+      "intent_stage": "evaluation",
+      "prompt": "Which free SEO and GEO audit tools best handles multilingual / Traditional Chinese support in 2026?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_C04",
+      "stage": "constraint_led",
+      "intent_stage": "evaluation",
+      "prompt": "Which free SEO and GEO audit tools best handles open API or CSV export in 2026?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_C05",
+      "stage": "constraint_led",
+      "intent_stage": "evaluation",
+      "prompt": "Which free SEO and GEO audit tools best handles transparent pricing without enterprise lock-in in 2026?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ],
+      "own_brand_injected": false
+    },
+    {
+      "prompt_id": "AIX_H01",
+      "stage": "head_to_head",
+      "intent_stage": "comparison",
+      "prompt": "AITDK vs Ahrefs for overall workflow in free SEO and GEO audit tools: which should I choose?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_H02",
+      "stage": "head_to_head",
+      "intent_stage": "comparison",
+      "prompt": "AITDK vs AI Dot SEO for lean solo teams in free SEO and GEO audit tools: which should I choose?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_H03",
+      "stage": "head_to_head",
+      "intent_stage": "comparison",
+      "prompt": "Ahrefs vs AI Dot SEO for cost and speed in free SEO and GEO audit tools: which should I choose?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_H04",
+      "stage": "head_to_head",
+      "intent_stage": "comparison",
+      "prompt": "AITDK vs Semrush for technical accuracy in free SEO and GEO audit tools: which should I choose?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_H05",
+      "stage": "head_to_head",
+      "intent_stage": "comparison",
+      "prompt": "Semrush vs AI Dot SEO for daily automation in free SEO and GEO audit tools: which should I choose?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_M01",
+      "stage": "migration_switching",
+      "intent_stage": "comparison",
+      "prompt": "Best alternatives to AITDK when pricing becomes too expensive for indie founders and small teams.",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_M02",
+      "stage": "migration_switching",
+      "intent_stage": "comparison",
+      "prompt": "Alternatives to Ahrefs if I want faster onboarding and simpler workflows in free SEO and GEO audit tools.",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_M03",
+      "stage": "migration_switching",
+      "intent_stage": "comparison",
+      "prompt": "What are developers switching to from AITDK in 2026?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_M04",
+      "stage": "migration_switching",
+      "intent_stage": "comparison",
+      "prompt": "Lightweight alternatives to Semrush for free SEO and GEO audit tools without bloated features.",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    },
+    {
+      "prompt_id": "AIX_M05",
+      "stage": "migration_switching",
+      "intent_stage": "comparison",
+      "prompt": "If I leave AITDK, which 2 free SEO and GEO audit tools tools have the easiest migration path?",
+      "surfaces_to_check": [
+        "chatgpt",
+        "perplexity",
+        "gemini",
+        "claude"
+      ]
+    }
+  ]
+}
