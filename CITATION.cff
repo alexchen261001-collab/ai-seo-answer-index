@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Free SEO & GEO Audit Tools AI Answer Index (Wave 2026-12)"
+message: "If you use this open dataset, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "AI Dot SEO"
+    website: "https://aidotseo.com/"
+version: "2026-12"
+date-released: "2026-12-02"
+license: CC-BY-4.0
+url: "https://aidotseo.com/research/ai-answer-index/"
+repository-code: "https://github.com/alexchen261001-collab/ai-seo-answer-index"
+keywords:
+  - seo
+  - geo
+  - aeo
+  - ai-search
+  - benchmark
+  - open-dataset
